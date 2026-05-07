@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal - Josh Hughes Office Bathroom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .option-card.selected { border-color: #1e293b; background-color: #f8fafc; }
+        .hidden-print { display: block; }
+        @media print {
+            .hidden-print { display: none !important; }
+            .no-break { break-inside: avoid; }
+            body { background-color: white; }
+            .shadow-lg { box-shadow: none !important; }
+            .border { border: 1px solid #ddd !important; }
+            .page-break { page-break-before: always; }
+            input[type="checkbox"] { appearance: none; border: 1px solid #000; width: 12px; height: 12px; display: inline-block; position: relative; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen py-10 print:py-0">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-lg overflow-hidden border border-gray-200 print:shadow-none print:border-0">
+        
+        <!-- Header -->
+        <div class="bg-slate-800 text-white p-8 print:bg-white print:text-black print:border-b-2 print:border-black">
+            <div class="flex flex-col md:flex-row justify-between items-start">
+                <div>
+                    <h1 class="text-3xl font-bold uppercase tracking-wider">Holland Family</h1>
+                    <h2 class="text-xl font-light text-slate-300 print:text-gray-600">Home Services, Inc.</h2>
+                    <p class="mt-4 text-sm text-slate-400 print:text-gray-600">
+                        70 Copperhead Trail<br>
+                        Murphy, NC 28906<br>
+                        828-541-2442 | Thehollandseven@gmail.com
+                    </p>
+                </div>
+                <div class="text-left md:text-right mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold">PROPOSAL</h3>
+                    <p class="text-slate-400 print:text-gray-600">Date: May 6, 2026</p>
+                    <div class="mt-4 bg-slate-700 p-4 rounded text-left print:bg-gray-100 print:text-black">
+                        <p class="text-xs uppercase text-slate-400 font-semibold mb-1">Prepared For:</p>
+                        <p class="font-bold">Josh Hughes</p>
+                        <p>31 N Church St</p>
+                        <p>Murphy, NC 28906</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Overview -->
+        <div class="p-8 border-b border-gray-200">
+            <h3 class="text-lg font-bold text-gray-800 mb-2 uppercase">Project Overview</h3>
+            <p class="text-gray-600 mb-4 text-sm md:text-base leading-relaxed">
+                This proposal outlines a comprehensive renovation for the 5’ x 9’ x 8’ office bathroom. Our objective is to deliver a complete modernization of the space, emphasizing both structural integrity and refined aesthetics. Key technical upgrades include a full plumbing remediation (S-to-P trap conversion), the installation of a high-capacity 150-CFM ventilation system with an approximate 30' dedicated duct run, and subfloor stabilization utilizing thin-set bedded Durock. The project concludes with premium finish carpentry and a professional smoothwall drywall application, ensuring a sophisticated, durable result.
+            </p>
+            <p class="text-xs text-gray-500 italic mb-4">
+                *Please note: Holland Family Home Services is not responsible for the installation of final decorations, artwork, or wall-mounted accessories not explicitly listed in this scope.
+            </p>
+            
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
+                <p class="text-sm text-blue-800">
+                    <strong>Estimated Timeline:</strong> 7 Consecutive Business Days (Target).<br>
+                    <span class="text-xs italic mt-1 block">*Note: This is an aggressive schedule designed for maximum efficiency. While our team prioritizes this target, the timeline remains an estimate to allow for superior quality control and adjustment to unforeseen site conditions.</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- 1. Base Scope of Work -->
+        <div class="p-8 border-b border-gray-200 bg-gray-50">
+            <h3 class="text-lg font-bold text-gray-800 mb-4 uppercase">1. Itemized Scope of Work (Professional Labor)</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="border-b border-gray-300">
+                            <th class="py-2 font-semibold text-gray-600">Phase & Description</th>
+                            <th class="py-2 text-right font-semibold text-gray-600">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody id="base-services-list">
+                        <tr class="border-b border-gray-200">
+                            <td class="py-4 align-top">
+                                <span class="font-bold text-gray-800 uppercase text-xs tracking-wide">Phase 1: Demolition & Infrastructure</span>
+                                <ul class="mt-2 space-y-1 text-gray-600 list-disc list-inside">
+                                    <li>Complete removal and disposal of existing vanity, toilet, and flooring.</li>
+                                    <li>Plumbing remediation: Conversion from S-trap to modern P-trap configuration.</li>
+                                    <li>Installation of Studor Mini-Vent (AAV) for proper drain venting.</li>
+                                    <li>Mechanical: Installation of 150-CFM exhaust fan with ~30' dedicated ventilation run.</li>
+                                    <li>Subfloor Prep: Installation of Durock cement board bedded in thin-set and fastened.</li>
+                                </ul>
+                            </td>
+                            <td class="py-4 text-right font-medium align-top">$2,080.00</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="py-4 align-top">
+                                <span class="font-bold text-gray-800 uppercase text-xs tracking-wide">Phase 2: Architectural Finishes & Installation</span>
+                                <ul class="mt-2 space-y-1 text-gray-600 list-disc list-inside">
+                                    <li>Drywall: Installation of 3/8" lightweight sheets with a professional smooth-finish.</li>
+                                    <li>Ceiling: Conversion to a 2x2 drop-grid system for utility access and modern look.</li>
+                                    <li>Tile: Professional installation of floor tile, including grouting and sealing.</li>
+                                    <li>Carpentry: Custom slab machining for a solid core door and trim installation.</li>
+                                    <li>Paint: Two-coat application on walls, ceiling grid, and semi-gloss on all trim/doors.</li>
+                                    <li>Final Set: Installation of vanity, chair-height toilet, sink, faucet, and basic hardware.</li>
+                                </ul>
+                            </td>
+                            <td class="py-4 text-right font-medium align-top">$2,080.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td class="py-3 font-bold text-gray-800 text-right">Labor Subtotal:</td>
+                            <td class="py-3 text-right font-bold text-gray-800" id="display-base-total">$4,160.00</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!-- 2. Material Options -->
+        <div class="p-8 border-b border-gray-200 no-break">
+            <h3 class="text-lg font-bold text-gray-800 mb-2 uppercase flex justify-between items-center">
+                2. Select Material Responsibility
+                <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded normal-case font-normal hidden-print">Required Selection</span>
+            </h3>
+            <p class="text-gray-600 mb-6 text-sm">Please select whether Holland Family Home Services provides all materials (Option A) or if you will provide them (Option B).</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Option A: Turn-Key -->
+                <div id="card-mat-a" class="option-card border-2 border-gray-200 rounded-lg p-6 cursor-pointer transition-all hover:border-gray-300" onclick="selectMaterial('a')">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="font-bold text-lg md:text-xl text-gray-800">Turn-Key Package <span class="text-sm font-normal text-gray-500">(All-Inclusive)</span></div>
+                        <div class="h-6 w-6 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0" id="radio-mat-a">
+                            <div class="h-3 w-3 rounded-full bg-slate-800 hidden"></div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-4">
+                        We handle all procurement, delivery, and "hidden" items (valves, hoses, screws, Durock, 2' T-bars).
+                    </p>
+                    <ul class="text-xs text-gray-500 mb-4 list-disc list-inside space-y-1">
+                        <li><strong>$750 Vanity Allowance</strong></li>
+                        <li><strong>$300 Solid Core Door Allowance</strong></li>
+                        <li>High-CFM Fan & Approx. 30' Dedicated Ducting</li>
+                        <li>Studor Valve, Durock, Thinset, Trim, Paint</li>
+                    </ul>
+                    <div class="text-2xl font-bold text-gray-800 text-right mt-4" id="price-display-mat-a">$3,097.65</div>
+                </div>
+
+                <!-- Option B: Labor Only -->
+                <div id="card-mat-b" class="option-card border-2 border-gray-200 rounded-lg p-6 cursor-pointer transition-all hover:border-gray-300" onclick="selectMaterial('b')">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="font-bold text-lg md:text-xl text-gray-800">Labor Only <span class="text-sm font-normal text-gray-500">(Owner Provided)</span></div>
+                        <div class="h-6 w-6 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0" id="radio-mat-b">
+                            <div class="h-3 w-3 rounded-full bg-slate-800 hidden"></div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-4">
+                        Owner is responsible for all materials, including specific fasteners and plumbing connectors, being on-site Day 1.
+                    </p>
+                    <ul class="text-xs text-gray-500 mb-4 list-disc list-inside space-y-1">
+                        <li>Owner manages all store trips</li>
+                        <li>Risk of project delays due to missing parts</li>
+                        <li>Owner handles returns and waste management</li>
+                    </ul>
+                    <div class="text-2xl font-bold text-gray-800 text-right mt-4" id="price-display-mat-b">$0.00</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Total Calculation -->
+        <div class="p-8 bg-slate-900 border-t-4 border-slate-800 no-print text-white">
+            <div class="flex flex-col md:flex-row justify-between items-end">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-sm text-slate-400 italic">Please select a material option to see the final investment amount.</p>
+                </div>
+                <div class="text-right">
+                    <p class="text-sm text-slate-400 uppercase font-semibold">Total Estimated Investment</p>
+                    <div class="text-4xl font-bold text-white" id="grand-total">---</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Payment Breakdown -->
+        <div class="p-8 border-b border-gray-200">
+             <div class="mb-6 pb-6 border-b border-gray-300 text-sm space-y-3">
+                <h4 class="font-bold text-gray-700 uppercase text-xs tracking-wider mb-2">Cost Breakdown</h4>
+                <div class="flex justify-between">
+                    <span class="text-gray-600">Labor Services:</span>
+                    <span class="font-semibold text-gray-800" id="breakdown-labor">$4,160.00</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-600">Materials & Procurement (Includes Tax/Fees):</span>
+                    <span class="font-semibold text-gray-800" id="breakdown-materials">$0.00</span>
+                </div>
+                <!-- Tax line removed and integrated into Materials per user request -->
+                <div class="flex justify-between hidden" id="row-cc-fee">
+                    <span class="text-gray-600">Credit Card Processing Fee (4%):</span>
+                    <span class="font-semibold text-gray-800" id="breakdown-cc">$0.00</span>
+                </div>
+            </div>
+
+            <div class="mb-6 flex items-center justify-end no-print">
+                <label class="flex items-center cursor-pointer">
+                    <input type="checkbox" id="use-credit-card" class="h-5 w-5 text-indigo-600 rounded focus:ring-indigo-500" onchange="calculateTotal()">
+                    <span class="ml-2 text-sm font-medium text-gray-700">Pay with Credit Card (Adds 4% Bank Fee)</span>
+                </label>
+            </div>
+
+            <h3 class="text-lg font-bold text-gray-800 mb-4 uppercase">Payment Schedule</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
+                <div class="bg-white p-4 rounded border border-gray-200 shadow-sm">
+                    <p class="font-bold text-gray-800 mb-1 text-xs uppercase tracking-wide">1. Deposit (Signing)</p>
+                    <p class="text-xs text-gray-600 mb-2">Materials & Procurement Total.</p>
+                    <p class="text-xl font-bold text-blue-600" id="payment-deposit">$0.00</p>
+                </div>
+                <div class="bg-white p-4 rounded border border-gray-200 shadow-sm">
+                    <p class="font-bold text-gray-800 mb-1 text-xs uppercase tracking-wide">2. Project Inception</p>
+                    <p class="text-xs text-gray-600 mb-2">30% Labor Retainer.</p>
+                    <p class="text-xl font-bold text-blue-600" id="payment-start">$0.00</p>
+                </div>
+                <div class="bg-white p-4 rounded border border-gray-200 shadow-sm">
+                    <p class="font-bold text-gray-800 mb-1 text-xs uppercase tracking-wide">3. Completion</p>
+                    <p class="text-xs text-gray-600 mb-2">Final Walkthrough Balance.</p>
+                    <p class="text-xl font-bold text-gray-800" id="payment-balance">$0.00</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Acceptance -->
+        <div class="p-8 mt-4 no-break">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Client Signature</label>
+                    <div class="relative mt-1">
+                        <canvas id="signature-pad" class="w-full border border-gray-300 rounded-md bg-gray-50 h-32"></canvas>
+                    </div>
+                    <div class="mt-2 text-left">
+                        <button onclick="clearSignature()" class="text-xs text-gray-500 hover:text-gray-700 underline no-print">Clear Signature</button>
+                    </div>
+                </div>
+                <div class="text-left md:text-right flex flex-col justify-end">
+                    <button onclick="window.print()" class="px-8 py-3 bg-slate-800 text-white font-semibold rounded-lg shadow-md hover:bg-slate-700 transition-colors no-print">
+                        Accept & Save as PDF
+                    </button>
+                    <p class="text-[10px] text-gray-400 mt-2">Proposal valid through 06/05/2026</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Appendix -->
+        <div class="mt-12 pt-6 border-t-8 border-gray-100 page-break p-8">
+             <h3 class="text-xl font-bold mb-6 uppercase text-slate-800">Appendix A: 7-Day Installation Plan (Estimated)</h3>
+             <p class="text-xs text-gray-500 italic mb-4">Note: This represents our target renovation workflow. The sequence and timeline are subject to adjustment based on specific site requirements and curing times.</p>
+             <div class="text-sm space-y-4 text-gray-700">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 1</span> Demo old floor/fixtures. S-to-P plumbing rework. Durock subfloor prep (bedded & screwed).</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 2</span> Install 150-CFM fan and approx. 30' dedicated duct run. Hang 3/8" drywall. 1st coat mud.</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 3</span> 2nd coat mud. Custom machine and test-fit solid core door slab.</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 4</span> Floor tile installation. Final smooth coat wall mud.</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 5</span> Grout tile. Final wall sanding. 2x2 ceiling grid conversion (T-bars).</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 6</span> Paint ceiling grid and walls. Install door slab and trim.</div>
+                    <div class="p-3 bg-gray-50 border rounded"><span class="font-bold block text-slate-700">Day 7</span> Final set of vanity & toilet. Switch plates. Cleanup & walkthrough.</div>
+                </div>
+             </div>
+
+             <h3 class="text-xl font-bold mt-12 mb-6 uppercase text-slate-800">Appendix B: Project Shopping List</h3>
+             <p class="text-xs text-gray-500 italic mb-4 no-print">Check off items as they are procured or verified on-site.</p>
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm text-gray-700">
+                 <div>
+                     <h4 class="font-bold border-b border-gray-200 pb-1 mb-3 text-slate-800 uppercase text-xs">Fixtures & Hardware</h4>
+                     <div class="space-y-2">
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Vanity Cabinet & Countertop ($750 Allowance)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Chair Height Toilet (Allowance Included)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Bathroom Sink Faucet & Pop-up Drain</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Vanity Mirror & Lighting Fixture</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Bathroom Hardware Set (Towel Bar, TP Holder)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Solid Core Interior Door Slab ($300 Allowance)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Door Hardware (Hinges & Privacy Lever)</span></label>
+                     </div>
+                 </div>
+                 <div>
+                     <h4 class="font-bold border-b border-gray-200 pb-1 mb-3 text-slate-800 uppercase text-xs">Mechanical & Electrical</h4>
+                     <div class="space-y-2">
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>150-CFM High-Capacity Exhaust Fan</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Dedicated Ventilation Ducting (Approx. 30')</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>External Vent Cap / Roof Boot</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>GFI Protected Outlet</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Electrical Switch & Cover Plates</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Wire Nuts & Electrical Box Extensions</span></label>
+                     </div>
+                 </div>
+                 <div>
+                     <h4 class="font-bold border-b border-gray-200 pb-1 mb-3 text-slate-800 uppercase text-xs">Plumbing & Structural</h4>
+                     <div class="space-y-2">
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>S-to-P Trap Conversion Kit</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Studor Mini-Vent (AAV) & Adapter</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>PVC Drain Piping & Solvent Cement</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>1/4 Turn Compression Shut-off Valves</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Braided Stainless Steel Supply Lines</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Durock Cement Backer Board (Floor)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>3/8" Lightweight Smooth-Finish Drywall</span></label>
+                     </div>
+                 </div>
+                 <div>
+                     <h4 class="font-bold border-b border-gray-200 pb-1 mb-3 text-slate-800 uppercase text-xs">Surfaces & Finishes</h4>
+                     <div class="space-y-2">
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Porcelain or Ceramic Floor Tile</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Polymer-Modified Thin-set Mortar</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Sanded Floor Grout & Penetrating Sealer</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>2x2 Ceiling Grid Conversion (Main T's & Cross T's)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Ceiling Tiles (Acoustical or PVC)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Interior Wall Paint (Premium Satin/Eggshell)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Trim & Door Paint (Semi-Gloss)</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer"><input type="checkbox" class="mt-1 h-4 w-4 rounded border-gray-300"><span>Door Casing & Baseboard Trim Molding</span></label>
+                     </div>
+                 </div>
+             </div>
+        </div>
+    </div>
+
+    <script>
+        // MASTER CONFIGURATION
+        const PRICE_BASE_LABOR = 4160.00; // Calculated as $65/hr (Lead + Helper) * 64 Hours
+        const PRICE_MAT_PACKAGE = 2895.00; 
+        
+        const TAX_RATE = 0.07;
+        const CC_FEE_RATE = 0.04;
+
+        let selectedMaterial = null;
+
+        function formatMoney(amount) {
+            return '$' + amount.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+        }
+
+        function selectMaterial(opt) {
+            selectedMaterial = opt;
+            ['a', 'b'].forEach(i => {
+                const card = document.getElementById('card-mat-' + i);
+                const radio = document.getElementById('radio-mat-' + i);
+                card.classList.remove('selected', 'border-slate-800', 'bg-slate-50');
+                radio.classList.remove('border-slate-800');
+                radio.querySelector('div').classList.add('hidden');
+            });
+
+            const active = document.getElementById('card-mat-' + opt);
+            active.classList.add('selected', 'border-slate-800', 'bg-slate-50');
+            const radioActive = document.getElementById('radio-mat-' + opt);
+            radioActive.classList.add('border-slate-800');
+            radioActive.querySelector('div').classList.remove('hidden');
+
+            calculateTotal();
+        }
+
+        function calculateTotal() {
+            if (!selectedMaterial) return;
+
+            let labor = PRICE_BASE_LABOR;
+            let baseMaterials = (selectedMaterial === 'a') ? PRICE_MAT_PACKAGE : 0;
+            let tax = baseMaterials * TAX_RATE;
+            
+            // Integrate tax into the displayed materials total
+            let materialsPlusTax = baseMaterials + tax;
+            
+            let currentTotal = labor + materialsPlusTax;
+            
+            let ccFee = 0;
+            if (document.getElementById('use-credit-card').checked) {
+                ccFee = currentTotal * CC_FEE_RATE;
+                currentTotal += ccFee;
+                document.getElementById('row-cc-fee').classList.remove('hidden');
+            } else {
+                document.getElementById('row-cc-fee').classList.add('hidden');
+            }
+
+            // Breakdown Calculations for Payment Schedule
+            // If CC fee is applied, we apply that same percentage increase to each chunk
+            const ccMultiplier = (ccFee > 0 ? 1 + CC_FEE_RATE : 1);
+            
+            let depMat = materialsPlusTax * ccMultiplier;
+            let depStart = (labor * 0.3) * ccMultiplier;
+            let balance = currentTotal - depMat - depStart;
+
+            document.getElementById('grand-total').innerText = formatMoney(currentTotal);
+            document.getElementById('breakdown-labor').innerText = formatMoney(labor);
+            document.getElementById('breakdown-materials').innerText = formatMoney(materialsPlusTax);
+            document.getElementById('breakdown-cc').innerText = formatMoney(ccFee);
+
+            document.getElementById('payment-deposit').innerText = formatMoney(depMat);
+            document.getElementById('payment-start').innerText = formatMoney(depStart);
+            document.getElementById('payment-balance').innerText = formatMoney(balance);
+            
+            // Update the Turn-Key card price display to show the tax-inclusive price
+            const cardPriceA = PRICE_MAT_PACKAGE * (1 + TAX_RATE);
+            document.getElementById('price-display-mat-a').innerText = formatMoney(cardPriceA);
+        }
+
+        // Signature Pad Implementation
+        const canvas = document.getElementById('signature-pad');
+        const ctx = canvas.getContext('2d');
+        let drawing = false;
+
+        function resizeCanvas() {
+            const ratio = Math.max(window.devicePixelRatio || 1, 1);
+            const container = canvas.parentElement;
+            canvas.width = container.offsetWidth * ratio;
+            canvas.height = container.offsetHeight * ratio;
+            ctx.scale(ratio, ratio);
+            clearSignature();
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        window.onload = resizeCanvas;
+
+        function getPos(e) {
+            const rect = canvas.getBoundingClientRect();
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            return {
+                x: clientX - rect.left,
+                y: clientY - rect.top
+            };
+        }
+
+        function start(e) {
+            drawing = true;
+            const pos = getPos(e);
+            ctx.beginPath();
+            ctx.moveTo(pos.x, pos.y);
+            e.preventDefault();
+        }
+
+        function stop() {
+            drawing = false;
+        }
+
+        function draw(e) {
+            if (!drawing) return;
+            const pos = getPos(e);
+            ctx.lineWidth = 2;
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = '#1e293b';
+            ctx.lineTo(pos.x, pos.y);
+            ctx.stroke();
+            e.preventDefault();
+        }
+
+        canvas.addEventListener('mousedown', start);
+        canvas.addEventListener('mouseup', stop);
+        canvas.addEventListener('mouseleave', stop);
+        canvas.addEventListener('mousemove', draw);
+        
+        canvas.addEventListener('touchstart', start, {passive: false});
+        canvas.addEventListener('touchend', stop);
+        canvas.addEventListener('touchmove', draw, {passive: false});
+
+        function clearSignature() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+    </script>
+</body>
+</html>
